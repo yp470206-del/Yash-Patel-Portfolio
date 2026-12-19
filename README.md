@@ -4,7 +4,7 @@ A responsive personal portfolio website designed and developed to showcase my pr
 
 ## 🌐 Live Website
 
-**Portfolio:** Add your GitHub Pages URL here after deployment.
+**Portfolio:https://yp470206-del.github.io/Yash-Patel-Portfolio/** 
 
 ## 👨‍💻 About Me
 
